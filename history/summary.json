@@ -62,16 +62,16 @@
     "url": "https://patap.org.ua",
     "icon": "https://icons.duckduckgo.com/ip3/patap.org.ua.ico",
     "slug": "patap",
-    "status": "down",
-    "uptime": "98.72%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "89.91%",
-    "uptimeMonth": "77.70%",
-    "uptimeYear": "93.90%",
+    "status": "up",
+    "uptime": "98.70%",
+    "uptimeDay": "66.16%",
+    "uptimeWeek": "86.05%",
+    "uptimeMonth": "76.58%",
+    "uptimeYear": "93.81%",
     "time": 692,
-    "timeDay": 758,
-    "timeWeek": 704,
-    "timeMonth": 658,
+    "timeDay": 674,
+    "timeWeek": 717,
+    "timeMonth": 656,
     "timeYear": 671,
     "dailyMinutesDown": {
       "2026-09-08": 211,
@@ -148,7 +148,7 @@
       "2026-11-22": 317,
       "2026-11-24": 24,
       "2026-11-23": 676,
-      "2026-11-29": 0
+      "2026-11-29": 487
     }
   }
 ]
